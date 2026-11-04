@@ -3,6 +3,8 @@ import numpy as np
 import os
 import math
 
+import utils.transport
+import utils.session
 # Image paths
 combo1_path = r"s:\Raydo\Frontend\public\food_taxi_combo_poster.png"
 combo2_path = r"s:\Raydo\Frontend\public\food_taxi_combo_poster2.png"
